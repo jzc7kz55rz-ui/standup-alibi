@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "Sorry I missed standup — my alarm and I had a performance review, and it turns out I have been underperforming at waking up for six months."
-MAX_CHARS = 180  # the gate accepts 1..180 characters
+MAX_CHARS = 180  # gate: entry must be 1..180 characters
 
 
 def entry_text():
