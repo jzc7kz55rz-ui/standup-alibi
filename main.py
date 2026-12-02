@@ -3,7 +3,7 @@
 from pathlib import Path
 
 LINE = "Sorry I missed standup — my alarm and I had a performance review, and it turns out I have been underperforming at waking up for six months."
-LIMIT = 180  # the gate takes 1..180 characters
+LIMIT = 180  # the gate takes 1..180 characters; the line must fit
 
 
 def entry_text():
